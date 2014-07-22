@@ -2,9 +2,8 @@ This Wiki is a knowledge base for all tasks necessary for organizing the user gr
 
 # Tasks
 
-## Advertizing a meeting
+Advertizing a meeting
 
-* [[Sending mails|Sending+Mails]]
-
+* [[Advertizing a meeting|Advertizing+a+Meeting]]
 
 
