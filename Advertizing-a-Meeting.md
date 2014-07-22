@@ -1,4 +1,4 @@
-This is a regular task. Each monthly meeting and occasional irregular meeting has to go through this task.
+What do I have to do if I want to communicate a new meeting?
 
 ## Mailing Lists
 
