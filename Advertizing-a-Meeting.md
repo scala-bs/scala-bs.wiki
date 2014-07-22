@@ -1,8 +1,8 @@
 ## Mailing Lists
 
-* [cs-studs@ibr.cs.tu-bs.de](cs-studs@ibr.cs.tu-bs.de)
-* winfo-studs
-* scala-bs
+* cs-studs@ibr.cs.tu-bs.de
+* cs-wimis@ibr.cs.tu-bs.de
+* [https://github.com/scala-bs/scala-bs/issues/3]
 * stratum0 (?)
 
 ## Social Media
