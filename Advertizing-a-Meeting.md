@@ -1,3 +1,5 @@
+This is a regular task. Each monthly meeting and occasional irregular meeting has to go through this task.
+
 ## Mailing Lists
 
 * cs-studs@ibr.cs.tu-bs.de
