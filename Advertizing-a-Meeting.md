@@ -7,7 +7,7 @@
 
 ## Social Media
 
-* [Twitter \@scalabs](https://twitter.com/scalabs)
+* [Twitter @scalabs](https://twitter.com/scalabs)
 * [Clevershit](http://clevershit.de)
 
 ## Offline
