@@ -1,6 +1,6 @@
 ## Mailing Lists
 
-* cs-studs
+* [cs-studs@ibr.cs.tu-bs.de](cs-studs@ibr.cs.tu-bs.de)
 * winfo-studs
 * scala-bs
 * stratum0 (?)
