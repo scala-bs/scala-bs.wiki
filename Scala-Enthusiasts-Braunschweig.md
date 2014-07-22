@@ -4,7 +4,7 @@ This Wiki is a knowledge base for all tasks necessary for organizing the user gr
 
 ## Advertizing a meeting
 
-* [[Sending mails|sending-mails]]
+* [[Sending mails|Sending+Mails]]
 
 
 
