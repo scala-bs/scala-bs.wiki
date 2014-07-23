@@ -74,7 +74,7 @@ Writing a new post involves the following steps:
     ---
     ```
 
-4.  Write the post body using [kramdown syntax][kd].
+4.  Write the post body using [kramdown syntax][kd]. For an example, check out [the post for our first meeting][firstpost].
 5.  Do one of the following:
     1.  If you were using the browser: Save the new file.
     2.  If you were working on a local copy: Commit and push the new file.
@@ -88,3 +88,4 @@ Writing a new post involves the following steps:
 [posts]: https://github.com/scala-bs/scala-bs.github.io/tree/master/_posts
 [md]: http://daringfireball.net/projects/markdown/
 [kd]: http://kramdown.gettalong.org/syntax.html
+[firstpost]: https://raw.githubusercontent.com/scala-bs/scala-bs.github.io/master/_posts/2014-08-14-First-Meeting.md
