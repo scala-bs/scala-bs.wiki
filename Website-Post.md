@@ -15,7 +15,7 @@ Writing a new post involves the following steps:
     1. Go to the [posts folder][posts] and create a new file.
     2. Clone the github repository and create a new file.
 2.  Name the file according to the following scheme: YEAR-MONTH-DAY-POST-TITLE.md (e.g. _2014-08-14-First-Meeting.md_).
-3.  Write a file **header** containing a subset of the following keys:
+3.  Write a **file header** containing a subset of the following keys at the top of the file:
 
     **General keys:**
     +   pos: Position of the post. Determines an ordering over all posts. _(mandatory)_
@@ -73,6 +73,14 @@ Writing a new post involves the following steps:
     tags: col1
     ---
     ```
+
+4.  Write the post body using [kramdown syntax][kd].
+5.  Do one of the following:
+    1.  If you were adding in the browser: Save the new file.
+    2.  If you were working on a local copy: Commit and push the new file.
+6.  The post should be online within 10 minutes.
+
+
 
 [repo]: https://github.com/scala-bs/scala-bs.github.io
 [pages]: https://pages.github.com
