@@ -14,8 +14,7 @@ Send mails to the following lists:
 Post on the following platforms:
 
 *   [scala-bs.de](https://github.com/scala-bs/scala-bs.github.io)
-    
-    (see: [How do I write a new post on our website?](Website-Post))
+    +   (see: [How do I write a new post on our website?](Website-Post))
 *   [Twitter @scalabs](https://twitter.com/scalabs)
 *   [Clevershit](http://clevershit.de)
 *   Facebook (?)
