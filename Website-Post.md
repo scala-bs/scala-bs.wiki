@@ -45,14 +45,14 @@ Writing a new post involves the following steps:
 
     __Example file header__:
     
-    ---
+    \-\-\-
     title: About us
     pos: 10
     a: about-us-en
     de: about-us-de
     subtitle: Scala Enthusiasts BS
     tags: col2
-    ---
+    \-\-\-
 
 
 [repo]: https://github.com/scala-bs/scala-bs.github.io
