@@ -5,5 +5,5 @@ This wiki is a knowledge base for all tasks necessary for organizing the user gr
 *   [[Advertizing a Meeting|Advertizing+a+Meeting]] (How do I advertize a new meeting?)
 *   [[Designing a Poster|Posters]] (How do I make a new meetings poster?)
 *   [[Making Corporate Design Slides|Corporate+Design+Slides]] (How do I make corporate design slides?)
-*   [[Organizing a Meeting|Website+Post]] (How do I organize a meeting?)
+*   [[Organizing a Meeting|Organize+Meeting]] (How do I organize a meeting?)
 *   [[Posting on the Website|Website+Post]] (How do I write a new post on our website?)
