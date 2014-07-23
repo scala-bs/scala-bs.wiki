@@ -2,4 +2,5 @@ This Wiki is a knowledge base for all tasks necessary for organizing the user gr
 
 ### Tasks
 
-* [[Advertizing a meeting|Advertizing+a+Meeting]] (What do I have to do if I want to communicate a new meeting?)
+* [[Advertizing a meeting|Advertizing+a+Meeting]] (How do I communicate a new meeting?)
+* [[Posting on the Website|Website+Post]] (How do I write a new post on our website?)
