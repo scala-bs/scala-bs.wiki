@@ -1,4 +1,4 @@
-What do I have to do if I want to communicate a new meeting?
+How do I advertize a new meeting?
 
 ### Mailing Lists
 
