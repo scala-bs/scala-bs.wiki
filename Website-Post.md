@@ -16,8 +16,10 @@ Writing a new post involves the following steps:
     2. Clone the github repository and create a new file.
 2.  Name the file according to the following scheme: YEAR-MONTH-DAY-POST-TITLE.md (e.g. 2014-08-14-First-Meeting.md).
 3.  Write a file **header** containing a subset of the following keys:
-    * pos: Position of the post. Determines an ordering over all posts. (_mandatory_)
-    * title: Title of the post. If specified, overrides the title from the filename. (_optional_)
+
+    General keys:
+    *   pos: Position of the post. Determines an ordering over all posts. _(mandatory)_
+    *   title: Title of the post. If specified, overrides the title from the filename. _(optional)_
 
 
 
