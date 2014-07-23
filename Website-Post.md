@@ -43,7 +43,16 @@ Writing a new post involves the following steps:
     +   pos: Must be between 0 and 9 for the left column, between 10 and 19 for the middle column, and between 20 and 29 for the right column. _(mandatory)_
     +   tags: Must be _col1_ for the left column, _col2_ for the middle column, and _col3_ for the right column. _(mandatory)_
 
-
+    __Example file header__:
+    
+    ---
+    title: About us
+    pos: 10
+    a: about-us-en
+    de: about-us-de
+    subtitle: Scala Enthusiasts BS
+    tags: col2
+    ---
 
 
 [repo]: https://github.com/scala-bs/scala-bs.github.io
