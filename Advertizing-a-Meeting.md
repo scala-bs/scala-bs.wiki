@@ -2,6 +2,8 @@ How do I advertize a new meeting?
 
 ### Mailing Lists
 
+Send mails to the following lists:
+
 * cs-studs@ibr.cs.tu-bs.de
 * cs-wimis@ibr.cs.tu-bs.de
 * [https://github.com/scala-bs/scala-bs/issues/3](https://github.com/scala-bs/scala-bs/issues/3)
