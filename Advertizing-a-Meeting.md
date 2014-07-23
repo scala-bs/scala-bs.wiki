@@ -11,11 +11,16 @@ Send mails to the following lists:
 
 ### Social Media
 
+Post on the following platforms:
+
 * [scala-bs.de](https://github.com/scala-bs/scala-bs.github.io)
 * [Twitter @scalabs](https://twitter.com/scalabs)
 * [Clevershit](http://clevershit.de)
+* Facebook (?)
 
 ### Offline
+
+Design and print the following posters/flyers:
 
 * Plakate im IZ
 * Flyer auf der Plaza (?)
