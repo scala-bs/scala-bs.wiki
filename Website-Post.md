@@ -76,7 +76,7 @@ Writing a new post involves the following steps:
 
 4.  Write the post body using [kramdown syntax][kd].
 5.  Do one of the following:
-    1.  If you were adding in the browser: Save the new file.
+    1.  If you were using the browser: Save the new file.
     2.  If you were working on a local copy: Commit and push the new file.
 6.  The post should be online within 10 minutes.
 
