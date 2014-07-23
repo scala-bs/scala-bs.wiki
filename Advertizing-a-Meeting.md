@@ -24,5 +24,5 @@ Post on the following platforms:
 Design and print the following posters/flyers:
 
 *   Posters for IZ
-    +   [[How to make a new meetings poster?|Posters]]
+    +   [[How do I make a new meetings poster?|Posters]]
 *   Flyers on IZ plaza (?)
