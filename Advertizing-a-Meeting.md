@@ -22,5 +22,5 @@ Post on the following platforms:
 
 Design and print the following posters/flyers:
 
-* Plakate im IZ
-* Flyer auf der Plaza (?)
+* Posters for IZ
+* Flyers on IZ plaza (?)
