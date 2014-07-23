@@ -12,8 +12,8 @@ Posts are organized in the [posts folder][posts] of the jekyll sources and are i
 Writing a new post involves the following steps:
 
 1.  Do one of the following:
-    1. Go to the [posts folder][posts] and create a new file.
-    2. Clone the github repository and create a new file.
+    1. Go to the [\_posts folder][posts] and create a new file.
+    2. Clone the github repository and create a new file in your local \_posts folder.
 2.  Name the file according to the following scheme: YEAR-MONTH-DAY-POST-TITLE.md (e.g. _2014-08-14-First-Meeting.md_).
 3.  Write a **file header** containing a subset of the following keys at the top of the file:
 
