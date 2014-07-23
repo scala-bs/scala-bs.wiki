@@ -45,6 +45,7 @@ Writing a new post involves the following steps:
 
     __Example file header__:
     
+    ```
     \-\-\-
     title: About us
     pos: 10
@@ -53,7 +54,7 @@ Writing a new post involves the following steps:
     subtitle: Scala Enthusiasts BS
     tags: col2
     \-\-\-
-
+    ```
 
 [repo]: https://github.com/scala-bs/scala-bs.github.io
 [pages]: https://pages.github.com
