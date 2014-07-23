@@ -20,28 +20,28 @@ Writing a new post involves the following steps:
     **General keys:**
     +   pos: Position of the post. Determines an ordering over all posts. _(mandatory)_
     +   title: Title of the post (e.g. _Twitter_). If specified, overrides the title from the filename. _(optional)_
-    +   subtitle: A subtitle for the post (e.g. _Follow us_ for _Twitter_).
-    +   tags: Determines where the post will show on the page. Can be any combination of _meeting_, _col1_, _col2_, and _col3_.
+    +   subtitle: A subtitle for the post (e.g. _Follow us_ for _Twitter_). _(optional)_
+    +   tags: Determines where the post will show on the page. Can be any combination of _meeting_, _col1_, _col2_, and _col3_. _(optional)_
 
     **Link posts:** _(choose either these keys or the keys from **regular posts**)_
-    +   link: The url used in the link (e.g. _https://twitter.com/scalabs_).    
+    +   link: The url used in the link (e.g. _https://twitter.com/scalabs_). _(mandatory)_
 
     **Regular posts:** _(choose either these keys or the keys from **link posts**)_
-    +   a: The id of a post. Must start with a letter and can contains only letters, numbers, and the minus sign (e.g. meeting1-en).
-    +   de: If there is a separate post that is a direct German translation of this post, provide its __a__ tag here (e.g. meeting1-de).
-    +   en: If there is a separate post that is a direct English translation of this post, provide its __a__ tag here (e.g. meeting1-en).
+    +   a: The id of a post. Must start with a letter and can contains only letters, numbers, and the minus sign (e.g. meeting1-en). _(mandatory)_
+    +   de: If there is a separate post that is a direct German translation of this post, provide its __a__ tag here (e.g. meeting1-de). _(optional)_
+    +   en: If there is a separate post that is a direct English translation of this post, provide its __a__ tag here (e.g. meeting1-en). _(optional)_
     
-    **Meeting posts:** _(Meeting posts are **regular posts** that address meetings)_
-    +   pos: Must be greater than 30.
-    +   subtitle: Should be set to the date the meeting will happen (e.g. _AUGUST, 14th 2014_). If the key is not used in the header, defaults to the date as provided in the filename (e.g. having a file named _2014-08-14-First-Meeting.md_ will produce _AUGUST, 14th 2014_ as a subtitle).
-    +   tags: Must include _meeting_.
+    **Meeting posts:** _(meeting posts are **regular posts** that address meetings)_
+    +   pos: Must be greater than 30. _(mandatory)_
+    +   subtitle: Should be set to the date the meeting will happen (e.g. _AUGUST, 14th 2014_). If the key is not used in the header, defaults to the date as provided in the filename (e.g. having a file named _2014-08-14-First-Meeting.md_ will produce _AUGUST, 14th 2014_ as a subtitle). _(optional)_
+    +   tags: Must include _meeting_. _(mandatory)_
 
-    **Static pages:** _(Static pages are **regular posts** that do not address meetings, e.g. **About us**)_
-    +   pos: Must be between 0 and 29.
+    **Static pages:** _(static pages are **regular posts** that do not address meetings, e.g. **About us**)_
+    +   pos: Must be between 0 and 29. _(mandatory)_
 
-    **Pages in the footer:** _(**Static pages** that are linked in the footer)_
-    +   pos: Must be between 0 and 9 for the left column, between 10 and 19 for the middle column, and between 20 and 29 for the right column.
-    +   tags: Must be _col1_ for the left column, _col2_ for the middle column, and _col3_ for the right column.
+    **Pages in the footer:** _(**Static pages** or **link posts** that are linked in the footer)_
+    +   pos: Must be between 0 and 9 for the left column, between 10 and 19 for the middle column, and between 20 and 29 for the right column. _(mandatory)_
+    +   tags: Must be _col1_ for the left column, _col2_ for the middle column, and _col3_ for the right column. _(mandatory)_
 
 
 
