@@ -4,23 +4,24 @@ How do I advertize a new meeting?
 
 Send mails to the following lists:
 
-* cs-studs@ibr.cs.tu-bs.de
-* cs-wimis@ibr.cs.tu-bs.de
-* [https://github.com/scala-bs/scala-bs/issues/3](https://github.com/scala-bs/scala-bs/issues/3)
-* stratum0 (?)
+*   cs-studs@ibr.cs.tu-bs.de
+*   cs-wimis@ibr.cs.tu-bs.de
+*   [https://github.com/scala-bs/scala-bs/issues/3](https://github.com/scala-bs/scala-bs/issues/3)
+*   stratum0 (?)
 
 ### Social Media
 
 Post on the following platforms:
 
-* [scala-bs.de](https://github.com/scala-bs/scala-bs.github.io)
-* [Twitter @scalabs](https://twitter.com/scalabs)
-* [Clevershit](http://clevershit.de)
-* Facebook (?)
+*   [scala-bs.de](https://github.com/scala-bs/scala-bs.github.io)
+    (see: [How do I write a new post on our website?](Website-Post))
+*   [Twitter @scalabs](https://twitter.com/scalabs)
+*   [Clevershit](http://clevershit.de)
+*   Facebook (?)
 
 ### Offline
 
 Design and print the following posters/flyers:
 
-* Posters for IZ
-* Flyers on IZ plaza (?)
+*   Posters for IZ
+*   Flyers on IZ plaza (?)
