@@ -65,6 +65,15 @@ Writing a new post involves the following steps:
     ---
     ```
 
+    ```
+    ---
+    pos: 1
+    link: https://twitter.com/scalabs
+    subtitle: Follow us
+    tags: col1
+    ---
+    ```
+
 [repo]: https://github.com/scala-bs/scala-bs.github.io
 [pages]: https://pages.github.com
 [jekyll]: http://jekyllrb.com
