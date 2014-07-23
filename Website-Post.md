@@ -14,12 +14,33 @@ Writing a new post involves the following steps:
 1.  Do one of the following:
     1. Go to the [posts folder][posts] and create a new file.
     2. Clone the github repository and create a new file.
-2.  Name the file according to the following scheme: YEAR-MONTH-DAY-POST-TITLE.md (e.g. 2014-08-14-First-Meeting.md).
+2.  Name the file according to the following scheme: YEAR-MONTH-DAY-POST-TITLE.md (e.g. _2014-08-14-First-Meeting.md_).
 3.  Write a file **header** containing a subset of the following keys:
 
-    General keys:
-    *   pos: Position of the post. Determines an ordering over all posts. _(mandatory)_
-    *   title: Title of the post. If specified, overrides the title from the filename. _(optional)_
+    **General keys:**
+    +   pos: Position of the post. Determines an ordering over all posts. _(mandatory)_
+    +   title: Title of the post (e.g. _Twitter_). If specified, overrides the title from the filename. _(optional)_
+    +   subtitle: A subtitle for the post (e.g. _Follow us_ for _Twitter_).
+    +   tags: Determines where the post will show on the page. Can be any combination of _meeting_, _col1_, _col2_, and _col3_.
+
+    **Link posts:** _(choose either these keys or the keys from **regular posts**)_
+    +   link: The url used in the link (e.g. _https://twitter.com/scalabs_).    
+
+    **Regular posts:** _(choose either these keys or the keys from **link posts**)_
+    +   a: The id of a post. Must start with a letter and can contains only letters, numbers, and the minus sign (e.g. meeting1-en).
+    +   de: If there is a separate post that is a direct German translation of this post, provide its __a__ tag here (e.g. meeting1-de).
+    +   en: If there is a separate post that is a direct English translation of this post, provide its __a__ tag here (e.g. meeting1-en).
+    
+    **Meeting posts:** _(Meeting posts are **regular posts** that address meetings)_
+    +   pos: Must be greater than 30.
+    +   subtitle: Should be set to the date the meeting will happen (e.g. _AUGUST, 14th 2014_). If the key is not used in the header, defaults to the date as provided in the filename (e.g. having a file named _2014-08-14-First-Meeting.md_ will produce _AUGUST, 14th 2014_ as a subtitle).
+    +   tags: Must include _meeting_.
+
+    **Static pages:** _(Static pages are **regular posts** that do not address meetings, e.g. _About us_)_
+    +   pos: Must be between 0 and 29 (inclusive).
+
+    ****
+
 
 
 
