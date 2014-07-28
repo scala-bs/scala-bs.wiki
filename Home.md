@@ -11,6 +11,10 @@ This wiki is a knowledge base for all tasks necessary for organizing the user gr
 *   [[Posting on the Website|Website+Post]] (How do I write a new post on our website?)
 
 
+### Meetings
+1.  [[Meeting 1|Meeting+1]]
+
+
 ### Things that have to be done in the future
 
 *   Merch bestellen.
