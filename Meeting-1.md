@@ -32,14 +32,26 @@ This page contains our notes for the first meeting.
     + Functional programming in Scala
 + Parallel Collections
 + Pattern Matching
-+ Ausblick
++ Message: But wait, there is more (maybe more in the future)!
     + Macros
     + DSLs
-+ Auf Chad Fowlers Legacy Code eingehen 
 
 
 ### Beyond Scala’s Standard Library
 
-content
-
-
++ sbt
+    + build.sbt (Maven)
+    + compile (continuous compilation), run, package (build JAR), assembly (extensible, runnable JAR)
++ Akka
+    + Standard Beispiel (1 Master, 2 Worker, Textlänge) (son typisches Map Reduce Beispiel)
+    + Routing
+    + Remote
+    + Cluster
++ ScalaTest
+    + kleines Beispiel, das zeigt, wie viel geiler das im Vergleich zu JUnit ist.
++ Message: Und es gibt noch so viel mehr.
+    + Spray.io
+    + Play
+    + scalaz
+    + Spores
+    + maybe more
