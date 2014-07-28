@@ -12,4 +12,5 @@ This wiki is a knowledge base for all tasks necessary for organizing the user gr
 
 ### Things that have to be done in the future
 
+*   Merch bestellen.
 *   Sponsoren finden (Brötchen/Bier/Sticker/Merch).
