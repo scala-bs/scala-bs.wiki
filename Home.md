@@ -1,5 +1,6 @@
 This wiki is a knowledge base for all tasks necessary for organizing the user group.
 
+
 ### Tasks
 
 *   [[Advertizing a Meeting|Advertizing+a+Meeting]] (How do I advertize a new meeting?)
@@ -7,3 +8,8 @@ This wiki is a knowledge base for all tasks necessary for organizing the user gr
 *   [[Making Corporate Design Slides|Corporate+Design+Slides]] (How do I make corporate design slides?)
 *   [[Organizing a Meeting|Organize+Meeting]] (How do I organize a meeting?)
 *   [[Posting on the Website|Website+Post]] (How do I write a new post on our website?)
+
+
+### Things that have to be done in the future
+
+*   Sponsoren finden (Brötchen/Bier/Sticker/Merch).
