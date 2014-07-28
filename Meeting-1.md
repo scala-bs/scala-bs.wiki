@@ -6,32 +6,40 @@ This page contains our notes for the first meeting.
 
 ### Scala for Java Programmers
 
-+ Java Programmers can code Scala intuitively
++ (bei allen Beispielen: Ausführliche Typen, etc.)
++ Was heißt _Scala_?
++ Woher kommt Scala?
++ Wie alt ist Scala?
++ Scala läuft auf der JVM
++ Scala ist Typesafe
++ Java Code nehmen und in Scala umformen
++ Hallo World Program (kein Main, build in Singletons)
++ Vererbung
++ Traits
++ for-Comprehensions
++ More complex Java Example umformen in Scala
++ Zusammenfassen: Regeln, die man beachten muss, um Java Code in Scala umzuformen
++ Message: Java Programmers can code Scala intuitively
 
 
 ### Awesome Scala
 
-+ Scala is Java compatible
-+ Runs in the JVM
-+ No Boilerplate
-+ Console commands
-+ Rapid Prototyping
-+ Intuitiver (keine Semikolons)
-+ Typesafety
-+ Pattern Matching
-+ Higher Order Functions
-+ Functional programming in Scala
++ No Boilerplate: Semikolon, Punkte und Typen weglassen. Rapid Prototyping.
++ Implicits
++ for-comprehensions auseinander nehmen (wie sind die implementiert)
+    + Examples for Monads
+    + Higher Order Functions (vs. Java8)
+    + Functional programming in Scala
 + Parallel Collections
-+ Examples for Monads
-+ Macros
-+ DSLs
-+ Java8
++ Pattern Matching
++ Ausblick
+    + Macros
+    + DSLs
 + Auf Chad Fowlers Legacy Code eingehen 
 
 
 ### Beyond Scala’s Standard Library
 
 content
-
 
 
