@@ -26,6 +26,7 @@ This page contains our notes for the first meeting.
 + Macros
 + DSLs
 + Java8
++ Auf Chad Fowlers Legacy Code eingehen 
 
 
 ### Beyond Scala’s Standard Library
