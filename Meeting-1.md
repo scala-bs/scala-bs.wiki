@@ -42,6 +42,7 @@ This page contains our notes for the first meeting.
 + sbt
     + build.sbt (Maven)
     + compile (continuous compilation), run, package (build JAR), assembly (extensible, runnable JAR)
+    + Activator
 + Akka
     + Standard Beispiel (1 Master, 2 Worker, Textlänge) (son typisches Map Reduce Beispiel)
     + Routing
