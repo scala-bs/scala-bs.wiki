@@ -9,7 +9,7 @@ Our notes for the second meeting.
 Idee: Functional Programming Basics in Scala (phil)
 
 
-#### Haskell like functional programming
+##### Haskell like functional programming
 
 1.  var vs. val
 2.  mutable vs. immutable
@@ -22,7 +22,7 @@ Idee: Functional Programming Basics in Scala (phil)
 9.  List (```::```)
 
 
-#### Monads
+##### Monads
 
 1.  List Monad
 2.  map, filter, flatMap
