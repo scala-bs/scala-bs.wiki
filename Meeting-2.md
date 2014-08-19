@@ -1,0 +1,1 @@
+Our notes for the second meeting.
