@@ -13,6 +13,7 @@ This wiki is a knowledge base for all tasks necessary for organizing the user gr
 
 ### Meetings
 1.  [[Meeting 1|Meeting+1]]
+2.  [[Meeting 2|Meeting+2]]
 
 
 ### Things that have to be done in the future
