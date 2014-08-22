@@ -8,7 +8,7 @@ Ideas for future talks.
 
 + Implicits
 + apply / unapply
-+ case matching
+  + case matching
 + partial functions
 + _funktionaler Teil_
 + tail recursion
@@ -24,6 +24,7 @@ Ideas for future talks.
 + Rechtsassoziativität (```::```)
 + update (```()=```)
 + infix Notation
++ Scala Collections
 
 
 ### Scala Related
@@ -36,7 +37,7 @@ Ideas for future talks.
 + Entwicklungsumgebungen
 + CHORD-Ring mit Akka
 + Monaden
-+ _funktionale Art zu generalisieren_-Pattern
++ Type Classes
 + Akka
 + Typsystem
 + Spores
