@@ -4,41 +4,55 @@ Ideas for future talks.
 ## Topics
 
 
-### Scala Features
+### Scala Core Features
++ Basics
+  + Implicits 
+  + for-comprehension
+  + Option vs. null
 
-+ Implicits
-+ apply / unapply
-  + case matching
-+ partial functions
++ Syntax Particularities 
+  + update (```()=```)
+  + Rechtsassoziativität (```::```)
+  + infix Notation
+
 + _funktionaler Teil_
-+ tail recursion
-+ Option Monade
-+ for-comprehension
+  + val vs. var
+  + mutable vs. immutable
+  + tail recursion
+  + Option Monade
+
++ case matching
+  + apply / unapply
+  + partial functions
+
++ Scala collections
+
++ Scala type system
+
++ lazy evaluation
+  + .view
+  + lazy val
+
+### Additional Scala Features
++ DSLs
 + String Interpolation (```s"foo $bar baz"```) (z.B. json, xml, email, url)
 + parser combinators
-+ val vs. var
-+ mutable vs. immutable
-+ .view
-+ lazy val
-+ Option vs. null
-+ Rechtsassoziativität (```::```)
-+ update (```()=```)
-+ infix Notation
-+ Scala Collections
-
-
-### Scala Related
-
-+ Play
-+ DSLs
-+ Sbt / Activator
 + Macros
-+ Scala in Android
-+ Entwicklungsumgebungen
-+ CHORD-Ring mit Akka
-+ Monaden
-+ Type Classes
 + Akka
-+ Typsystem
-+ Spores
+
+### Frameworks
++ Play
++ Scala in Android
 + ScalaTest
+
+### Tools
++ Sbt / Activator
++ Entwicklungsumgebungen
+
+### Programming Patterns
++ Benutzen von Monaden in Scala
++ Type Classes
++ Spores
+
+### Code Examples
++ CHORD-Ring mit Akka
