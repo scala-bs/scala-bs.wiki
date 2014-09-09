@@ -7,7 +7,7 @@ Organizing a meeting is a complex task that encompasses a number of minor tasks:
 
 1.  You first need to decide for the [type of meeting](#type) you are planning.
 2.  Then, you need to [book a room](#room).
-3.  [Advertize][#advertize] the Meeting
+3.  [Advertize](#advertize) the Meeting
 
 
 ## <a name="type">Choose a Meeting Type</a>
