@@ -27,16 +27,16 @@ Writing a new post involves the following steps:
     +   link: The url used in the link (e.g. _https://twitter.com/scalabs_). _(mandatory)_
 
     **Regular posts:** _(choose either these keys or the keys from **link posts**)_
-    +   a: The id of a post. Must start with a letter and can contains only letters, numbers, and the minus sign (e.g. meeting1-en). _(mandatory)_
-    +   de: If there is a separate post that is a direct German translation of this post, provide its __a__ key here (e.g. meeting1-de). _(optional)_
-    +   en: If there is a separate post that is a direct English translation of this post, provide its __a__ key here (e.g. meeting1-en). _(optional)_
+    +   a: The id of a post. Must start with a letter and can contains only letters, numbers, and the minus sign (e.g. _meeting1-en_). _(mandatory)_
+    +   de: If there is a separate post that is a direct German translation of this post, provide its __a__ key here (e.g. _meeting1-de_). _(optional)_
+    +   en: If there is a separate post that is a direct English translation of this post, provide its __a__ key here (e.g. _meeting1-en_). _(optional)_
     
     **Meeting posts:** _(meeting posts are **regular posts** that address meetings)_
     +   pos: Must be greater than 30. _(mandatory)_
     +   subtitle: Should be set to the date the meeting will happen (e.g. _AUGUST, 14th 2014_). If the key is not used in the header, defaults to the date as provided in the filename (e.g. having a file named _2014-08-14-First-Meeting.md_ will produce _AUGUST, 14th 2014_ as a subtitle). _(optional)_
     +   tags: Must include _meeting_. _(mandatory)_
 
-    **Static pages:** _(static pages are **regular posts** that do not address meetings, e.g. **About us**)_
+    **Static pages:** _(static pages are **regular posts** that do not address meetings, e.g. _About us_)_
     +   pos: Must be between 0 and 29. _(mandatory)_
 
     **Pages in the footer:** _(**Static pages** or **link posts** that are linked in the footer)_
