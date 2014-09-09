@@ -36,7 +36,7 @@ Writing a new post involves the following steps:
     +   subtitle: Should be set to the date the meeting will happen (e.g. _AUGUST, 14th 2014_). If the key is not used in the header, defaults to the date as provided in the filename (e.g. having a file named _2014-08-14-First-Meeting.md_ will produce _AUGUST, 14th 2014_ as a subtitle). _(optional)_
     +   tags: Must include _meeting_. _(mandatory)_
 
-    **Static pages:** _(static pages are **regular posts** that do not address meetings, e.g. _About us_)_
+    **Static pages:** _(static pages are **regular posts** that do not address meetings, e.g. **About us**)_
     +   pos: Must be between 0 and 29. _(mandatory)_
 
     **Pages in the footer:** _(**Static pages** or **link posts** that are linked in the footer)_
