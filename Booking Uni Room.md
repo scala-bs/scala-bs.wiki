@@ -30,7 +30,7 @@ Get your form stamped there.
 
 The [university's facility management][facility] is located in [Spielmannstr. 20][maps], Raum 008.
 It is usually opened from 9:00am until 11:30am.
-Go there, hand your form in and get another stamp.
+Go there, hand in your form and get another stamp.
 
 
 ### Permission
