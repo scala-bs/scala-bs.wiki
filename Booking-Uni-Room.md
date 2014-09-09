@@ -1,7 +1,7 @@
 How do I book a room at the TU-BS?
 
 
-## Booking a Room
+## Overview
 
 A number of people are involved in booking a room at the TU BS:
 First you need a host to invite you.
