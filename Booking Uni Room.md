@@ -36,7 +36,7 @@ Go there, hand in your form and get another stamp.
 ### Permission
 
 A permission will be send to your host.
-You need to pick it up and show it to officials if they show up at the meeting.
+You need to pick it up and show it to officials if they show up at the meeting and request it.
 
 
 
