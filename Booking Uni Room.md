@@ -22,7 +22,7 @@ They will print and fill out a [Formular zur Überlassung von Hochschuleinrichtu
 ### Facility management IZ
 
 Assuming the room is in the IZ you need to get permission from the local facility management.
-Currently this is done by PERSON in room IZ 3XX.
+Currently this is done by Frank Rust in room IZ 3XX.
 Get your form stamped there.
 
 
