@@ -38,10 +38,10 @@ Ideas for future talks.
 + String Interpolation (```s"foo $bar baz"```) (z.B. json, xml, email, url)
 + parser combinators
 + Macros
-+ Akka
 
 ### Frameworks
 + Play
++ Akka
 + Scala in Android
 + ScalaTest
 
@@ -53,6 +53,7 @@ Ideas for future talks.
 + Benutzen von Monaden in Scala
 + Type Classes
 + Spores
++ Akka Patterns
 
 ### Code Examples
 + CHORD-Ring mit Akka
