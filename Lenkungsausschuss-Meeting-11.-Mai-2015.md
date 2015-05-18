@@ -74,6 +74,7 @@
 + Liste mit Leuten brainstormen, die wir in der Wirtschaft kennen und die unsere Ankündigungen weiterleiten könnten (siehe unten)
 + die Ankündigungsmails sollten ausführlicher sein und auch schildern, warum man als Nicht-Scala Programmierer zu dem Vortrag kommen sollte
 + Evtl. klarer hervorheben, dass es bei den Scala Enthusiasten primär um die Begeisterung an Software Architektur / Entwicklung und am Programmieren im Allgemeinen *am Beispiel Scala* geht
++ Vorträge beim kommenden Treffen: Yevgen und Simon.
 
 
 ### Was ist passiert?
