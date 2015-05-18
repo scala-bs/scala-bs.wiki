@@ -27,4 +27,4 @@ This wiki is a knowledge base for all tasks necessary for organizing the user gr
 
 ### Lenkungsuasschuss
 
-1. 
+1. [[11. Mai 2015|Lenkungsausschuss-Meeting-11.-Mai-2015]]
