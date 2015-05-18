@@ -4,11 +4,59 @@
 2. Vortragsvideos auf Youtube laden
 3. Vortragstermine halbes Jahr vorher ankündigen
 4. Webseite erneuern
-5. Strategische Ausrichtung für das kommende Jahr (klingt albern :D aber mir fällt nix anderes ein)
+5. Strategische Ausrichtung für das kommende Jahr
 6. Semantik Vortrag
 
 
-## Leute, die wir in der Wirtschaft kennen Liste
+## Aktueller Stand
+
++ wir wünschen uns mehr Teilnehmer
++ die Gruppe der potentiellen Vortragenden wird erweitert um Arne, Yevgen und Philipp
++ Treffen sollten alle zwei Monate stattfinden
++ bislang haben wir den Fokus auf die Theorie gelegt, kaum praktische Sessions
++ die Grundlagen von Scala haben wir schon gut abgedeckt
++ unsere Teilnehmer sind im Moment praktisch nur Studenten
+
+
+## Vortragsvideos
+
++ Youtube muss autorisiert werden (=> Felix: DONE)
++ Videos müssen geschnitten werden (=> phil & Simon: 7/9)
++ Videos müssen hochgeladen werden (=> phil & Simon: 7/9)
+
+
+## Vorher Ankündigen
+
++ unser Ziel: Jeden zweiten Monat, jeden zweiten Donnerstag
++ fest ankündigen
++ wieder Handzettel machen (allerdings reichen 50)
++ dazu sollten wir das Template mal in LaTeX konvertieren (=> phil)
+
+
+## Webseite erneuern
+
++ im Grunde braucht es einfach ein Tutorial, wie die Seite zu bedienen ist (siehe [[hier|Website-Post]])
+
+
+## Semantik Vortrag
+
++ 4. Juno
++ 2 Teile
+    * Lexik / Syntax (=> Arne)
+    * Irgendwas dazu passendes (=> phil)
+
+
+## Future
+
++ wir wollen mehr Leute ziehen
++ wir wollen die Target Audience auch auf die Wirtschaft erweitern
++ zunächst in IZ 160 bleiben aber langfristig auf einen anderen Raum umsteigen (vllcht. Kneipe in Uniumgebung oder Ameno) (=> Simon)
++ Liste mit Leuten brainstormen, die wir in der Wirtschaft kennen und die unsere Ankündigungen weiterleiten könnten (siehe unten)
++ die Ankündigungsmails sollten ausführlicher sein und auch schildern, warum man als Nicht-Scala Programmierer zu dem Vortrag kommen sollte
++ Evtl. klarer hervorheben, dass es bei den Scala Enthusiasten primär um die Begeisterung an Software Architektur / Entwicklung und am Programmieren im Allgemeinen *am Beispiel Scala* geht
+
+
+### Leute, die wir in der Wirtschaft kennen Liste
 
 + Markus (phil)
 + Filzo (alle)
