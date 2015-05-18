@@ -24,6 +24,11 @@
 + Videos müssen geschnitten werden (=> phil & Simon: 7/9)
 + Videos müssen hochgeladen werden (=> phil & Simon: 7/9)
 
+### Was ist passiert?
+
++ Felix hat den Youtube Account autorisiert
++ Simon und phil haben sieben der Videos geschnitten, auf Youtube geladen und auf der Webseite verlinkt
+
 
 ## Vorher Ankündigen
 
@@ -32,10 +37,20 @@
 + wieder Handzettel machen (allerdings reichen 50)
 + dazu sollten wir das Template mal in LaTeX konvertieren (=> phil)
 
+### Was ist passiert?
+
++ noch nichts
+
 
 ## Webseite erneuern
 
 + im Grunde braucht es einfach ein Tutorial, wie die Seite zu bedienen ist (siehe [[hier|Website-Post]])
+
+
+### Was ist passiert?
+
++ phil hat hier das Tutorial verlinkt
+
 
 
 ## Semantik Vortrag
@@ -44,6 +59,11 @@
 + 2 Teile
     * Lexik / Syntax (=> Arne)
     * Irgendwas dazu passendes (=> phil)
+
+
+### Was ist passiert?
+
++ Arne und phil treffen sich am 22. Mai um die Inhalte zu besprechen
 
 
 ## Future
@@ -56,16 +76,17 @@
 + Evtl. klarer hervorheben, dass es bei den Scala Enthusiasten primär um die Begeisterung an Software Architektur / Entwicklung und am Programmieren im Allgemeinen *am Beispiel Scala* geht
 
 
-### Leute, die wir in der Wirtschaft kennen Liste
+### Was ist passiert?
 
-+ Markus (phil)
-+ Filzo (alle)
-+ Kokemüller (Arne)
-+ Steffi & Tobi (phil, Simon)
-+ Raimar (phil)
-+ Winnie (phil)
-+ Wernersen (Simon, phil)
-+ Simon (Simon)
-+ Chrissi (Simon)
-+ Julia & Ronni (Simon, phil)
-+ Pip (Simon, phil)
++ Liste der Leute, die wir kennen
+    + Markus (phil)
+    + Filzo (alle)
+    + Kokemüller (Arne)
+    + Steffi & Tobi (phil, Simon)
+    + Raimar (phil)
+    + Winnie (phil)
+    + Wernersen (Simon, phil)
+    + Simon (Simon)
+    + Chrissi (Simon)
+    + Julia & Ronni (Simon, phil)
+    + Pip (Simon, phil)
