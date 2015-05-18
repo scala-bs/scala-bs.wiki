@@ -23,3 +23,8 @@ This wiki is a knowledge base for all tasks necessary for organizing the user gr
 
 *   Merch bestellen.
 *   Sponsoren finden (Brötchen/Bier/Sticker/Merch).
+
+
+### Lenkungsuasschuss
+
+1. 
