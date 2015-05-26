@@ -64,6 +64,7 @@
 ### Was ist passiert?
 
 + Arne und phil treffen sich am 22. Mai um die Inhalte zu besprechen
++ Wir werden uns jetzt doch erst am 28. Mai treffen
 
 
 ## Future
